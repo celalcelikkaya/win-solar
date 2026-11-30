@@ -3,6 +3,12 @@
 **Win Solar** switches Windows between light and dark with the sun. It is a small native tray app (C# .NET 8 + WPF)
 that stays out of the way.
 
+<p align="center"><img src="docs/screenshots/win-solar-switch.gif" width="750" alt="Win Solar rolling Windows from light to dark mode"></p>
+
+| Follows the room light | Auto, Light or Dark | Settings |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/win-solar-flyout-dark.png" width="260" alt="Win Solar following the room light"> | <img src="docs/screenshots/win-solar-flyout-light.png" width="260" alt="Win Solar in light mode"> | <img src="docs/screenshots/win-solar-settings.png" width="260" alt="Win Solar settings"> |
+
 ## Features
 
 - **Sunrise and sunset** for your place, calculated offline. With **Follow the weather**, cloudy days move the
