@@ -116,8 +116,11 @@ He prefers few questions: make sensible calls, write them down (see "Decisions")
 
 ## Next
 
-- Publish v3.0.0 on GitHub Releases (Celal's call: it is public), following `docs/release-checklist.md`; then check
-  the update path once with a 3.0.1.
+- v3.0.0 is published on GitHub Releases (2026-11-27; installer hash checked after download, Defender submission
+  sent). Next release 3.0.1 (`docs/release-checklist.md`) also checks the in-app update path end to end.
+- Portfolio (`celalcelikkaya/celalcelikkaya.github.io`, Win Solar card): real captures of the flyout, Settings and a
+  light/dark GIF built from real captures with the Roller math (`SwitchOverlay`: 1.6 s, cubic ease, 12% band); the
+  overlay itself is excluded from capture, so it cannot be recorded.
 - Hide Me (Celal's next app idea) lives in its own repo, `D:\Projects\hide-me` (`IDEA.md`).
 
 ## Decisions (check before changing)
