@@ -319,11 +319,13 @@ public static class SettingsSheet
 
     internal static FrameworkElement Segmented<T>((string Label, T Value)[] options, T selected, Action<T> picked)
     {
-        var grid = new System.Windows.Controls.Primitives.UniformGrid { Rows = 1 };
+        var grid = new SegmentPanel();
         var group = Guid.NewGuid().ToString("N");
         foreach (var (label, value) in options)
         {
-            var radio = new RadioButton { Content = label, GroupName = group, IsChecked = EqualityComparer<T>.Default.Equals(value, selected) };
+            // A wrapping, centred text: only the longest label wraps, and only when the row is too narrow.
+            var text = new TextBlock { Text = label, TextWrapping = TextWrapping.Wrap, TextAlignment = TextAlignment.Center };
+            var radio = new RadioButton { Content = text, GroupName = group, IsChecked = EqualityComparer<T>.Default.Equals(value, selected) };
             radio.SetResourceReference(FrameworkElement.StyleProperty, "Segment");
             radio.Checked += (_, _) => { if (!EqualityComparer<T>.Default.Equals(value, selected)) picked(value); };
             grid.Children.Add(radio);
