@@ -55,3 +55,9 @@ docs/                design, plans, release checklist
 
 Releases follow [docs/release-checklist.md](docs/release-checklist.md). Win Solar 2 (Electron) lives in the git
 history and the `v1.0.0` release.
+
+## License
+
+Copyright © 2026 Celal Çelikkaya. All rights reserved. Win Solar is proprietary software: free to
+download and use, but it may not be copied, modified, redistributed or sold without written permission.
+See [LICENSE](LICENSE).
