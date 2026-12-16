@@ -7,7 +7,9 @@ or the light in your room. It sits in the tray and does its job quietly.
 
 <p align="center"><b><a href="https://github.com/celalcelikkaya/win-solar/releases/latest">Or download the installer</a></b></p>
 
-<p align="center"><img src="media/win-solar-switch.gif" width="750" alt="Win Solar rolling Windows from light to dark mode"></p>
+| Light by day, dark by night | Dark when away |
+| :---: | :---: |
+| <img src="media/win-solar-switch.gif" width="400" alt="Win Solar rolling Windows from light to dark mode"> | <img src="media/win-solar-away.gif" width="400" alt="Dark when away: two eyes keep watch, then the desktop rolls back in"> |
 
 | Light by day | Dark by night |
 | :---: | :---: |
@@ -32,8 +34,6 @@ wallpaper is kept and comes back when you want it.
 
 **Dark when away** (optional, off until you turn it on): when you step away, a pair of friendly eyes keeps watch and
 the screen goes dark. Sit down and look at the screen, and it wakes up. Camera pictures are never saved.
-
-<p align="center"><img src="media/win-solar-away.gif" width="750" alt="Dark when away: two eyes keep watch, then the desktop rolls back in"></p>
 
 ## Install
 
