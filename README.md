@@ -26,9 +26,9 @@ or the light in your room. It sits in the tray and does its job quietly.
 **A calm switch:** the new theme rolls down the screen in a moment. A full screen game or video is never
 interrupted. A small card tells you before a switch, so you can snooze it, skip it or switch right away.
 
-**Day and night look:** an accent color for each, a pointer that turns white or black with the theme, and the
-built in Lake wallpaper that moves with the sun. You can also bring in a dynamic wallpaper (.heic). Your own
-wallpaper is kept and comes back when you want it.
+**Day and night look:** an accent color for each, and the built in Lake wallpaper that moves with the sun. The
+installer version also turns the pointer white or black with the theme. You can also bring in a dynamic wallpaper
+(.heic). Your own wallpaper is kept and comes back when you want it.
 
 **Battery:** dark mode below 20% when you are unplugged. **Win + Shift + D** switches by hand at any time.
 
