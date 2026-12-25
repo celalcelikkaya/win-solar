@@ -6,7 +6,7 @@ Win Solar is made by Oxtry. It has no accounts, no ads and no analytics. Nothing
 
 ## What stays on your PC
 
-Your settings, your place and a short log live in `%AppData%\Win Solar` on your PC. Uninstalling Win Solar and
+Your settings, your place and a short log live in `%AppData%\Win Solar` on your PC (the Microsoft Store version keeps them in its own app folder). Uninstalling Win Solar and
 deleting that folder removes them.
 
 ## Location
